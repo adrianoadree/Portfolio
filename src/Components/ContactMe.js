@@ -68,18 +68,18 @@ const ContactMe = () => {
                             style={{
                                 width: "100%",
                                 padding: "1.2em 0.75em 0.5em",
-                                border: formData.name ? "2px solid #948979" : "none",
-                                borderBottom: "2px solid #948979",
+                                border: formData.name ? "2px solid #CC5500" : "none",
+                                borderBottom: "2px solid #CC5500",
                                 background: "transparent",
                                 color: "#fff",
                                 fontSize: "1.2em",
                                 outline: "none",
                                 transition: "all 0.3s ease",
                             }}
-                            onFocus={(e) => (e.target.style.border = "2px solid #948979")}
+                            onFocus={(e) => (e.target.style.border = "2px solid #CC5500")}
                             onBlur={(e) =>
                             (e.target.style.border = formData.name
-                                ? "2px solid #948979"
+                                ? "2px solid #CC5500"
                                 : "none")
                             }
                         />
@@ -90,7 +90,7 @@ const ContactMe = () => {
                                 top: formData.name ? "-1.2em" : "1.2em",
                                 fontSize: formData.name ? "1em" : "1.2em",
                                 fontWeight: "600",
-                                color: formData.name ? "#948979" : "#aaa",
+                                color: formData.name ? "#FFFFFF" : "#aaa",
                                 transition: "all 0.3s ease",
                                 pointerEvents: "none",
                                 backgroundColor: "#0F0E0E",
@@ -112,18 +112,18 @@ const ContactMe = () => {
                             style={{
                                 width: "100%",
                                 padding: "1.2em 0.75em 0.5em",
-                                border: formData.email ? "2px solid #948979" : "none",
-                                borderBottom: "2px solid #948979",
+                                border: formData.email ? "2px solid #CC5500" : "none",
+                                borderBottom: "2px solid #CC5500",
                                 background: "transparent",
                                 color: "#fff",
                                 fontSize: "1.2em",
                                 outline: "none",
                                 transition: "all 0.3s ease",
                             }}
-                            onFocus={(e) => (e.target.style.border = "2px solid #948979")}
+                            onFocus={(e) => (e.target.style.border = "2px solid #CC5500")}
                             onBlur={(e) =>
                             (e.target.style.border = formData.email
-                                ? "2px solid #948979"
+                                ? "2px solid #CC5500"
                                 : "none")
                             }
                         />
@@ -134,7 +134,7 @@ const ContactMe = () => {
                                 top: formData.email ? "-1.2em" : "1.2em",
                                 fontSize: formData.email ? "1em" : "1.2em",
                                 fontWeight: "600",
-                                color: formData.email ? "#948979" : "#aaa",
+                                color: formData.email ? "#FFFFFF" : "#aaa",
                                 transition: "all 0.3s ease",
                                 pointerEvents: "none",
                                 backgroundColor: "#0F0E0E",
@@ -156,8 +156,8 @@ const ContactMe = () => {
                             style={{
                                 width: "100%",
                                 padding: "1.2em 0.75em 0.5em",
-                                border: formData.message ? "2px solid #948979" : "none",
-                                borderBottom: "2px solid #948979",
+                                border: formData.message ? "2px solid #CC5500" : "none",
+                                borderBottom: "2px solid #CC5500",
                                 background: "transparent",
                                 color: "#fff",
                                 fontSize: "1.2em",
@@ -165,10 +165,10 @@ const ContactMe = () => {
                                 transition: "all 0.3s ease",
                                 resize: "none",
                             }}
-                            onFocus={(e) => (e.target.style.border = "2px solid #948979")}
+                            onFocus={(e) => (e.target.style.border = "2px solid #CC5500")}
                             onBlur={(e) =>
                             (e.target.style.border = formData.message
-                                ? "2px solid #948979"
+                                ? "2px solid #CC5500"
                                 : "none")
                             }
                         />
@@ -179,7 +179,7 @@ const ContactMe = () => {
                                 top: formData.message ? "-1.2em" : "1.2em",
                                 fontSize: formData.message ? "1em" : "1.2em",
                                 fontWeight: "600",
-                                color: formData.message ? "#948979" : "#aaa",
+                                color: formData.message ? "#FFFFFF" : "#aaa",
                                 transition: "all 0.3s ease",
                                 pointerEvents: "none",
                                 backgroundColor: "#0F0E0E",

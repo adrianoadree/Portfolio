@@ -275,7 +275,8 @@
 }
 
 .text-link:hover {
-  color: #DFD0B8;
+  color: #CC5500;
+  font-weight: bold;
 }
 
 .active-link {
@@ -344,31 +345,27 @@
 
 .view-button {
   height: auto;
-  border-radius: 1em;
+  border-radius: .5em;
   background-color: rgba(0, 0, 0, 0);
-  border: solid .2em #948979;
-  color: #948979;
+  background-color: #CC5500;
+  border: solid 2px #CC5500;
+  color: white;
   font-size: 3em;
   z-index: -1;
+  transition: transform 0.3s ease-in-out;
 }
 
 .view-button:hover {
-  height: auto;
-  width: auto;
-  border-radius: 1em;
-  background-color: #948979;
-  border: solid 2px #948979;
-  color: white;
-  font-size: 3em;
+  transform: scale(1.05);
   z-index: -1;
 }
 
 .submit-button {
   height: auto;
   border-radius: .5em;
-  background-color: rgba(0, 0, 0, 0);
-  border: solid 0.1em #948979;
-  color: #948979;
+  background-color: #CC5500;
+  border: solid 0.1em #CC5500;
+  color: white;
   font-size: 3em;
   transition: 0.3s ease;
   cursor: pointer;
@@ -376,10 +373,7 @@
 
 /* Hover effect */
 .submit-button:hover {
-  background-color: #948979;
-  color: #fff;
   transform: scale(1.05);
-  /* optional subtle zoom */
 }
 
 
@@ -502,20 +496,15 @@ body {
   white-space: nowrap;
   height: auto;
   border-radius: 1em;
-  background-color: rgba(0, 0, 0, 0);
-  border: solid .2em #948979;
-  color: #948979;
+  background-color: #CC5500;
+  border: solid .2em #CC5500;
+  color: white;
   font-size: 1.2em;
+  transition: transform 0.3s ease-in-out;
 }
 
 .projects-button:hover {
-  height: auto;
-  width: auto;
-  border-radius: 1em;
-  background-color: #948979;
-  border: solid 2px #948979;
-  color: white;
-  font-size: 1.2em;
+  transform: scale(1.1);
 }
 
 
@@ -690,15 +679,5 @@ body {
     font-size: 1.5em;
   }
 
-  .view-button:hover {
-    height: auto;
-    width: auto;
-    border-radius: 1em;
-    background-color: #948979;
-    border: solid 2px #948979;
-    color: white;
-    font-size: 1.5em;
-    z-index: -1;
-  }
 
 }
