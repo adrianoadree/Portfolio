@@ -11,10 +11,8 @@ function Home() {
 
     return (
         <>
-
-
-
-
+            <title>Adrian Adriano | Website Specialist & Web Developer</title>
+            <meta name="description" content="Explore Adrian Adriano's portfolio. A Website Specialist experienced in WordPress, October CMS, responsive web design, website management, and SEO." />
             <Greetings />
             <AboutMe />
             <Skills />

@@ -12,7 +12,8 @@ const About = () => {
 
     return (
         <>
-            <title>About Me | Adrian Adriano</title>
+            <title>About Me | Website Specialist</title>
+            <meta name="description" content="Learn more about Adrian Adriano, a Website Specialist with experience in WordPress development, CMS management, website optimization, and SEO." />
             <div className='row px-5' style={{ height: 'auto', minHeight: '100vh', backgroundColor: '#1d1d1dff' }}>
                 <div style={{ marginTop: '10em' }}>
                     <h1 className='fade-text text-center fontTitle px-5 pt-5 m-auto' style={{ marginTop: '.2em', fontSize: "10em", color: "wheat" }}>
