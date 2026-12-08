@@ -12,6 +12,7 @@ const About = () => {
 
     return (
         <>
+            <title>About Me | Adrian Adriano</title>
             <div className='row px-5' style={{ height: 'auto', minHeight: '100vh', backgroundColor: '#1d1d1dff' }}>
                 <div style={{ marginTop: '10em' }}>
                     <h1 className='fade-text text-center fontTitle px-5 pt-5 m-auto' style={{ marginTop: '.2em', fontSize: "10em", color: "wheat" }}>
