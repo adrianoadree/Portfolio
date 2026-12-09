@@ -4,7 +4,7 @@ import ContactMe from "../Components/ContactMe";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faLinkedin, faGithub } from '@fortawesome/free-brands-svg-icons';
 import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
-import hero from '../Assets/IMG_0386.png'
+import hero from '../Assets/aboutpage-heroimage.png'
 
 const About = () => {
 
@@ -26,6 +26,7 @@ const About = () => {
                                     backgroundRepeat: 'no-repeat',
                                     maxWidth: '70vw',
                                     height: 'auto',
+                                    maxHeight: '80vh',
                                     float: 'left',
                                 }} />
                             </div>
