@@ -280,12 +280,14 @@
   background-color: #CC5500;
   padding: 5px 10px;
   border-radius: 10px;
+  transition: color 0.3s ease;
 }
 
 .contact-link:hover {
   background-color: #E87524;
   border-color: #E87524;
   color: #FFFFFF;
+  scale: 1.05;
 }
 
 .fontRaleway {
