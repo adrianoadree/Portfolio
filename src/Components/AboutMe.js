@@ -17,7 +17,7 @@ const AboutMe = () => {
                         visible: { opacity: 1, scale: 1 },
                         hidden: { opacity: 0, scale: 0 }
                     }}>
-                    <h1 className='fontTitle px-5' style={{ marginTop: '.7em', fontSize: "10em", color: "#948979" }}>
+                    <h1 className='fontTitle px-5' style={{ marginTop: '.7em', fontSize: "10em", color: "wheat" }}>
                         About Me
                     </h1>
 
@@ -35,6 +35,7 @@ const AboutMe = () => {
                         visible: { opacity: 1, scale: 1 },
                         hidden: { opacity: 0, scale: 0 }
                     }}>
+
                     <p className="fontRaleway aboutme-component" style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
                         Hi, I’m Adrian, a Web Designer working remotely with our Ortigas office. I specialize in creating and maintaining modern, user-friendly websites using React.js, JavaScript, HTML, and CSS, with SEO and Google Analytics integrated to help sites perform at their best. Beyond coding, I love adding creative touches through graphic design and vector illustrations, making each project not just functional but visually engaging.
                     </p>

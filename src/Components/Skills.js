@@ -10,6 +10,8 @@ import photoshopicon from '../Assets/Skills/Adobe-Photoshop.png'
 import illustratoricon from '../Assets/Skills/Adobe-Illustrator.png'
 import githubicon from '../Assets/Skills/github-logo.png'
 import wordPressicon from '../Assets/Skills/pngfind.com-wordpress-logo-png-2371723.png'
+import googleanalyticsicon from '../Assets/Skills/google-analytics.svg'
+import googlesearchconsoleicon from '../Assets/Skills/google-search-console.svg'
 
 
 import { motion } from "framer-motion";
@@ -24,6 +26,8 @@ const Skills = () => {
         { name: "WordPress", icon: wordPressicon, link: "https://wordpress.com/" },
         { name: "React.js", icon: ReactJsicon, link: "https://react.dev/" },
         { name: "Firebase", icon: firebaseicon, link: "https://firebase.google.com/" },
+        { name: "Google Analytics", icon: googleanalyticsicon, link: "https://developers.google.com/analytics" },
+        { name: "Google Search Console", icon: googlesearchconsoleicon, link: "https://search.google.com/search-console/about" },
         { name: "Bootstrap", icon: bootstrapicon, link: "https://getbootstrap.com/" },
         { name: "HTML5", icon: HTMLicon, link: "https://developer.mozilla.org/en-US/docs/Web/HTML" },
         { name: "CSS3", icon: CSSicon, link: "https://developer.mozilla.org/en-US/docs/Web/CSS" },

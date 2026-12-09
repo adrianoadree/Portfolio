@@ -1,17 +1,25 @@
+
 import { useState } from "react";
 import { Outlet, NavLink } from "react-router-dom";
 import 'bootstrap/dist/css/bootstrap.min.css';
-import AALogo from '../Assets/AA-white.png'
+import AALogo from '../Assets/AA-white.png';
 
 const Navigation = () => {
     const [isOpen, setIsOpen] = useState(false);
 
     const toggleMenu = () => setIsOpen(!isOpen);
 
+    const scrollToContact = () => {
+        const element = document.getElementById("contact-me");
+        if (element) {
+            element.scrollIntoView({ behavior: "smooth" });
+        }
+    };
+
     return (
         <>
-            <nav className='navstyle'>
-                {/* Hamburger menu (only visible on mobile/tablet) */}
+            <nav className="navstyle">
+
                 <button
                     className="hamburger"
                     onClick={toggleMenu}
@@ -19,9 +27,8 @@ const Navigation = () => {
                     ☰
                 </button>
 
-                {/* Logo */}
-                <div className='nav-logo'>
-                    <NavLink className='text-link' to="/">
+                <div className="nav-logo">
+                    <NavLink className="text-link" to="/">
                         <img
                             className="dropshadow-hover"
                             src={AALogo}
@@ -31,8 +38,8 @@ const Navigation = () => {
                     </NavLink>
                 </div>
 
-                {/* Desktop links (unchanged) */}
-                <div className='text-link-container nav-bar-right'>
+                <div className="text-link-container nav-bar-right">
+
                     <NavLink
                         to="/about-me"
                         className={({ isActive }) =>
@@ -41,6 +48,7 @@ const Navigation = () => {
                     >
                         About Me
                     </NavLink>
+
                     <NavLink
                         to="/projects"
                         className={({ isActive }) =>
@@ -49,6 +57,7 @@ const Navigation = () => {
                     >
                         Projects
                     </NavLink>
+
                     <NavLink
                         to="/arts"
                         className={({ isActive }) =>
@@ -57,25 +66,46 @@ const Navigation = () => {
                     >
                         Arts
                     </NavLink>
+
+                    <NavLink
+                        to="/#contact-me"
+                        onClick={scrollToContact}
+                        className="contact-link"
+                    >
+                        Contact Me
+                    </NavLink>
+
                 </div>
 
-                {/* Mobile dropdown */}
                 <div className={`nav-links-mobile ${isOpen ? "open" : ""}`}>
                     <NavLink to="/about-me" className="text-link" onClick={() => setIsOpen(false)}>
                         About Me
                     </NavLink>
+
                     <NavLink to="/projects" className="text-link" onClick={() => setIsOpen(false)}>
                         Projects
                     </NavLink>
+
                     <NavLink to="/arts" className="text-link" onClick={() => setIsOpen(false)}>
                         Arts
                     </NavLink>
+
+                    <NavLink
+                        to="/#contact-me"
+                        onClick={() => {
+                            setIsOpen(false);
+                            scrollToContact();
+                        }}
+                    >
+                        Contact Me
+                    </NavLink>
                 </div>
+
             </nav>
 
             <Outlet />
         </>
-    )
+    );
 };
 
 export default Navigation;

@@ -251,11 +251,14 @@
 
 .text-link-container {
   display: flex;
+  align-items: center;
+  /* Vertically center all nav links */
   gap: 50px;
   font-weight: 800;
   font-size: 1.5em;
   padding: 10px;
-  border-bottom: 4px #948979 solid;
+  border-bottom: none;
+  /* Remove wheat-colored borderline */
 }
 
 .text-link {
@@ -263,6 +266,26 @@
   text-decoration: none;
   color: #948979;
   transition: color 0.3s ease;
+}
+
+/* Contact Me - Separate Button Styling */
+.contact-link {
+  display: flex;
+  align-items: center;
+  font-family: RaleWay;
+  text-decoration: none;
+  color: #FFFFFF;
+  transition: background-color 0.3s ease;
+  border: 1px solid #CC5500;
+  background-color: #CC5500;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+.contact-link:hover {
+  background-color: #E87524;
+  border-color: #E87524;
+  color: #FFFFFF;
 }
 
 .fontRaleway {
@@ -378,7 +401,7 @@
 
 
 .thunder-container {
-  color: #0077CC;
+  color: wheat;
   display: flex;
   justify-content: center !important;
 }

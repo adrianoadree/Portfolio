@@ -4,13 +4,29 @@ import Greetings from '../Components/Greetings';
 import AboutMe from '../Components/AboutMe';
 import Skills from '../Components/Skills';
 import Footer from '../Components/Footer';
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
 import artBlade from '../Assets/art-blade.jpg'
 import projectBlade from '../Assets/projects-blade.jpg'
 
 
 function Home() {
 
+    const projectsRef = useRef(null);
+    const artsRef = useRef(null);
+
+    const { scrollYProgress: projectsProgress } = useScroll({
+        target: projectsRef,
+        offset: ["start end", "end start"]
+    });
+
+    const { scrollYProgress: artsProgress } = useScroll({
+        target: artsRef,
+        offset: ["start end", "end start"]
+    });
+
+    const projectsY = useTransform(projectsProgress, [0, 1], ["-15%", "15%"]);
+    const artsY = useTransform(artsProgress, [0, 1], ["-15%", "15%"]);
 
     return (
         <>
@@ -19,10 +35,16 @@ function Home() {
             <Greetings />
             <AboutMe />
             <Skills />
-            <div className='row py-5' style={{
-                height: 'auto', backgroundColor: '#0F0E0E'
+
+
+
+            {/* PROJECTS SECTION */}
+            <div ref={projectsRef} className='row py-5 overflow-hidden' style={{
+                height: 'auto',
+                backgroundColor: '#0F0E0E'
             }}>
-                <div className='col-lg-7 p-5 justify-contents-center'>
+
+                <div className='col-lg-6 p-5 justify-contents-center'>
                     <motion.div
                         initial="hidden"
                         whileInView="visible"
@@ -31,10 +53,18 @@ function Home() {
                         variants={{
                             visible: { opacity: 1, scale: 1 },
                             hidden: { opacity: 0, scale: 0 }
-                        }}>
-                        <h2 className='text-center fontTitle' style={{ fontSize: "10em", color: "#F5DEB3 " }}>Projects</h2>
-                        <p className="fontRaleway aboutme-component" style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
-                            A showcase of my personal and academic projects, highlighting my creativity, technical skills, and passion for building functional and engaging digital experiences.                                                           </p>
+                        }}
+                    >
+                        <h2 className='text-center fontTitle'
+                            style={{ fontSize: "10em", color: "#F5DEB3" }}>
+                            Projects
+                        </h2>
+
+                        <p className="fontRaleway aboutme-component py-5"
+                            style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
+                            A showcase of my personal and academic projects, highlighting my creativity, technical skills, and passion for building functional and engaging digital experiences.
+                        </p>
+
                         <a href='/projects'>
                             <button
                                 className='view-button dropshadow-hover fontRaleway px-5 py-3'
@@ -44,47 +74,56 @@ function Home() {
                             </button>
                         </a>
                     </motion.div>
-
                 </div>
-                <div className='col-lg-5  text-center' style={{
-                    backgroundImage: `url(${projectBlade})`, backgroundSize: 'cover',
-                    backgroundPosition: 'center',
-                }}>
-                    <motion.div
-                        initial="hidden"
-                        whileInView="visible"
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.5 }}
-                        variants={{
-                            visible: { opacity: 1, scale: 1 },
-                            hidden: { opacity: 0, scale: 0 }
-                        }}>
 
-                    </motion.div>
+                {/* PROJECTS PARALLAX IMAGE */}
+                <div className='col-lg-6 position-relative overflow-hidden'
+                    style={{ minHeight: '500px' }}>
+
+                    <motion.div
+                        style={{
+                            position: 'absolute',
+                            top: '-15%',
+                            left: 0,
+                            width: '100%',
+                            height: '130%',
+                            backgroundImage: `url(${projectBlade})`,
+                            backgroundSize: 'cover',
+                            backgroundPosition: 'center',
+                            y: projectsY
+                        }}
+                    />
                 </div>
 
             </div>
-            <div className='row py-5' style={{
-                height: 'auto', backgroundColor: '#0F0E0E'
+
+
+            {/* ARTS SECTION */}
+            <div ref={artsRef} className='row py-5 overflow-hidden' style={{
+                height: 'auto',
+                backgroundColor: '#0F0E0E'
             }}>
 
-                <div className='col-lg-5  text-center' style={{
-                    backgroundImage: `url(${artBlade})`, backgroundSize: 'cover',
-                    backgroundPosition: 'center',
-                }}>
-                    <motion.div
-                        initial="hidden"
-                        whileInView="visible"
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.5 }}
-                        variants={{
-                            visible: { opacity: 1, scale: 1 },
-                            hidden: { opacity: 0, scale: 0 }
-                        }}>
+                {/* ARTS PARALLAX IMAGE */}
+                <div className='col-lg-6 position-relative overflow-hidden'
+                    style={{ minHeight: '500px' }}>
 
-                    </motion.div>
+                    <motion.div
+                        style={{
+                            position: 'absolute',
+                            top: '-15%',
+                            left: 0,
+                            width: '100%',
+                            height: '130%',
+                            backgroundImage: `url(${artBlade})`,
+                            backgroundSize: 'cover',
+                            backgroundPosition: 'center',
+                            y: artsY
+                        }}
+                    />
                 </div>
-                <div className='col-lg-7 p-5 justify-contents-center'>
+
+                <div className='col-lg-6 p-5 justify-contents-center'>
                     <motion.div
                         initial="hidden"
                         whileInView="visible"
@@ -93,10 +132,18 @@ function Home() {
                         variants={{
                             visible: { opacity: 1, scale: 1 },
                             hidden: { opacity: 0, scale: 0 }
-                        }}>
-                        <h2 className='text-center fontTitle' style={{ fontSize: "10em", color: "#F5DEB3 " }}>Arts</h2>
-                        <p className="fontRaleway aboutme-component" style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
-                            A collection of my digital artworks, exploring creativity, visual storytelling, and different artistic styles through digital illustration and experimentation.                        </p>
+                        }}
+                    >
+                        <h2 className='text-center fontTitle'
+                            style={{ fontSize: "10em", color: "#F5DEB3" }}>
+                            Arts
+                        </h2>
+
+                        <p className="fontRaleway aboutme-component py-5"
+                            style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
+                            A collection of my digital artworks, exploring creativity, visual storytelling, and different artistic styles through digital illustration and experimentation.
+                        </p>
+
                         <a href='/arts'>
                             <button
                                 className='view-button dropshadow-hover fontRaleway px-5 py-3'
@@ -106,11 +153,13 @@ function Home() {
                             </button>
                         </a>
                     </motion.div>
-
                 </div>
+
             </div>
 
-            <ContactMe />
+            <div id="contact-me">
+                <ContactMe />
+            </div>
             <Footer />
 
 
