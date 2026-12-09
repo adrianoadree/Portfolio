@@ -378,6 +378,7 @@
 
 
 .thunder-container {
+  color: #0077CC;
   display: flex;
   justify-content: center !important;
 }
