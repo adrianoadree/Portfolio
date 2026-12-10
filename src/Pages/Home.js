@@ -62,7 +62,7 @@ function Home() {
 
                         <p className="fontRaleway aboutme-component py-5"
                             style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
-                            A showcase of my personal and academic projects, highlighting my creativity, technical skills, and passion for building functional and engaging digital experiences.
+                            Explore a collection of my personal and academic projects showcasing my experience in web development, front-end technologies, and digital design. Featuring responsive websites, web applications, and creative experiments, each project highlights my technical skills, problem-solving abilities, and passion for building functional, user-friendly, and engaging digital experiences.Explore a collection of my personal and academic projects showcasing my experience in web development, front-end technologies, and digital design. Featuring responsive websites, web applications, and creative experiments, each project highlights my technical skills, problem-solving abilities, and passion for building functional, user-friendly, and engaging digital experiences.
                         </p>
 
                         <a href='/projects'>
@@ -141,7 +141,7 @@ function Home() {
 
                         <p className="fontRaleway aboutme-component py-5"
                             style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
-                            A collection of my digital artworks, exploring creativity, visual storytelling, and different artistic styles through digital illustration and experimentation.
+                            Explore my digital art portfolio featuring original artworks created using Adobe Photoshop and Illustrator. This collection showcases my creativity, digital illustration skills, graphic design experiments, and visual storytelling through different artistic styles. From creative compositions to detailed digital artwork, each piece reflects my passion for visual design, color, composition, and artistic expression.Explore my digital art portfolio featuring original artworks created using Adobe Photoshop and Illustrator. This collection showcases my creativity, digital illustration skills, graphic design experiments, and visual storytelling through different artistic styles. From creative compositions to detailed digital artwork, each piece reflects my passion for visual design, color, composition, and artistic expression.
                         </p>
 
                         <a href='/arts'>

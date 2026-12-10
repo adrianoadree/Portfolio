@@ -37,7 +37,11 @@ const AboutMe = () => {
                     }}>
 
                     <p className="fontRaleway aboutme-component" style={{ fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
-                        Hi, I’m Adrian, a Web Designer working remotely with our Ortigas office. I specialize in creating and maintaining modern, user-friendly websites using React.js, JavaScript, HTML, and CSS, with SEO and Google Analytics integrated to help sites perform at their best. Beyond coding, I love adding creative touches through graphic design and vector illustrations, making each project not just functional but visually engaging.
+                        Hi, I'm Adrian, a Web Designer and Website Specialist with experience in building, maintaining, and optimizing modern, user-friendly websites. I work with technologies such as WordPress, React.js, JavaScript, HTML, and CSS to create responsive and functional digital experiences. My work also involves search engine optimization (SEO), website management, and Google Analytics to support website performance and visibility.
+                        <br />
+                        <br />
+                        Beyond web development, I have a passion for graphic design, digital illustration, and visual storytelling. I enjoy combining technical skills with creative thinking to build websites that balance functionality, usability, and visual appeal.
+
                     </p>
                     <a href='/about-me'>
                         <button
