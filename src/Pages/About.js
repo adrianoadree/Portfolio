@@ -89,82 +89,39 @@ const About = () => {
                             }} />
 
 
-                            <div className="aboutme-contact">
+                            <div
+                                className="aboutme-contact d-flex justify-content-center align-items-center gap-4"
+                                style={{
+                                    paddingTop: '1.5em',
+                                }}
+                            >
+                                <a
+                                    href="mailto:adrianoadriannn@gmail.com"
+                                    aria-label="Email"
+                                    style={{ color: '#948979', fontSize: '5em' }}
+                                >
+                                    <FontAwesomeIcon icon={faEnvelope} />
+                                </a>
 
-                                <h3>
-                                    <a
-                                        href="mailto:adrianoadriannn@gmail.com"
-                                        style={{
-                                            marginTop: '.3em',
-                                            fontSize: '.7em',
-                                            color: '#948979',
-                                            textDecoration: 'none',
-                                            display: 'inline-flex',
-                                            alignItems: 'center'
-                                        }}
-                                    >
-                                        <FontAwesomeIcon
-                                            icon={faEnvelope}
-                                            style={{
-                                                fontSize: '1.8em',
-                                                marginRight: '8px'
-                                            }}
-                                        />
-                                        adrianoadriannn@gmail.com
-                                    </a>
-                                </h3>
+                                <a
+                                    href="https://www.linkedin.com/in/adrianoadriannn/"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label="LinkedIn"
+                                    style={{ color: '#948979', fontSize: '5em' }}
+                                >
+                                    <FontAwesomeIcon icon={faLinkedin} />
+                                </a>
 
-                                <h3>
-                                    <a
-                                        className='text-link'
-                                        href="https://www.linkedin.com/in/adrianoadriannn/"
-                                        target='_blank'
-                                        rel="noreferrer"
-                                        style={{
-                                            marginTop: '.3em',
-                                            fontSize: '.7em',
-                                            color: '#948979',
-                                            textDecoration: 'none',
-                                            display: 'inline-flex',
-                                            alignItems: 'center'
-                                        }}
-                                    >
-                                        <FontAwesomeIcon
-                                            icon={faLinkedin}
-                                            style={{
-                                                fontSize: '1.8em',
-                                                marginRight: '8px'
-                                            }}
-                                        />
-                                        linkedin.com/in/adrianoadriannn/
-                                    </a>
-                                </h3>
-
-                                <h3>
-                                    <a
-                                        href="https://github.com/adrianoadree"
-                                        target="_blank"
-                                        rel="noreferrer"
-                                        style={{
-                                            marginTop: '.3em',
-                                            fontSize: '.7em',
-                                            color: '#948979',
-                                            textDecoration: 'none',
-                                            display: 'inline-flex',
-                                            alignItems: 'center'
-                                        }}
-                                    >
-                                        <FontAwesomeIcon
-                                            icon={faGithub}
-                                            style={{
-                                                fontSize: '1.8em',
-                                                marginRight: '8px'
-                                            }}
-                                        />
-                                        github.com/adrianoadree
-                                    </a>
-                                </h3>
-
+                                <a
+                                    href="https://github.com/adrianoadree"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label="GitHub"
+                                    style={{ color: '#948979', fontSize: '5em' }}
+                                >
+                                    <FontAwesomeIcon icon={faGithub} />
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -195,7 +152,7 @@ const About = () => {
                     style={headingStyle}
                     {...animationProps}
                 >
-                    Website Specialist | WordPress Developer
+                    Website Specialist | Front-End Developer
                 </motion.h2>
 
                 <motion.p

@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import Footer from '../Components/Footer';
 import art1 from '../Assets/Arts/Aesthetic_Conventionalism1.png'
 import art2 from '../Assets/Arts/Aesthetic_Conventionalism2.png'
@@ -15,26 +15,98 @@ import businesslogo2 from '../Assets/Arts/16-ball sport-nobg.png'
 import businesslogo3 from '../Assets/Arts/SIMOAT-logo.jpg'
 import businesslogo4 from '../Assets/Arts/ElFuego.png'
 import ContactMe from "../Components/ContactMe";
-
+import bg from "../Assets/artpagebanner.jpg"
 
 
 
 const Arts = () => {
 
 
+    const { scrollY } = useScroll();
+
+    const backgroundY = useTransform(
+        scrollY,
+        [0, 800],
+        ['0%', '35%']
+    );
 
     return (
         <>
             <title>Creative Works & Digital Art | Adrian Adriano</title>
             <meta name="description" content="Explore Adrian Adriano's creative work, digital illustrations, and visual experiments showcasing creativity and design beyond web development." />
 
-            <div className='row px-5' style={{ height: 'auto', minHeight: '100vh', backgroundColor: '#1d1d1dff' }}>
-                <div style={{ marginTop: '10em' }}>
-                    <h1 className='fade-text text-center fontTitle px-5 pt-5 m-auto' style={{ marginTop: '.2em', fontSize: "10em", color: "wheat" }}>
+            <div
+                className="row px-3 px-md-5"
+                style={{
+                    minHeight: '100vh',
+                    height: 'auto',
+                    position: 'relative',
+                    overflow: 'hidden',
+                    backgroundColor: '#0F0E0E',
+                }}
+            >
+                {/* PARALLAX BACKGROUND */}
+                <motion.div
+                    aria-hidden="true"
+                    style={{
+                        position: 'absolute',
+                        top: '-20%',
+                        left: 0,
+                        width: '100%',
+                        height: '140%',
+                        y: backgroundY,
+                        backgroundImage: `
+                        linear-gradient(
+                            to bottom,
+                            rgba(29, 29, 29, 0.69) 0%,
+                            rgba(15, 14, 14, 0.91) 70%,
+                            rgba(15, 14, 14, 0.97) 80%,
+                            rgb(15, 14, 14) 100%
+                        ),
+                        url(${bg})
+                    `,
+                        backgroundSize: 'cover',
+                        backgroundPosition: 'center',
+                        backgroundRepeat: 'no-repeat',
+                        zIndex: 0,
+                        pointerEvents: 'none',
+                    }}
+                />
+
+                {/* CONTENT */}
+                <div
+                    className="position-relative w-100"
+                    style={{
+                        marginTop: '10em',
+                        zIndex: 2,
+                    }}
+                >
+                    <h1
+                        className="fade-text text-center fontTitle px-2 px-md-5 pt-5 mx-auto"
+                        style={{
+                            marginTop: '.2em',
+                            fontSize: 'clamp(4rem, 10vw, 10em)',
+                            color: 'wheat',
+                        }}
+                    >
                         Arts
                     </h1>
-                    <p className="fontRaleway p-5 page-description" style={{ marginTop: '1em', fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
-                        Here you’ll find a collection of my Photoshop and Illustrator pieces that I’ve enjoyed creating over time. Each artwork is a little snapshot of my creativity, where I’ve experimented with different styles, colors, and ideas. For me, design is not just about making things look good, but also about expressing imagination and having fun with the process. This gallery is a glimpse into how I like to bring concepts to life visually while continuing to grow and explore as an artist.
+
+                    <p
+                        className="fontRaleway p-3 p-md-5 page-description"
+                        style={{
+                            marginTop: '1em',
+                            fontSize: 'clamp(1.1rem, 2vw, 2em)',
+                            color: '#d0c5b0',
+                            textAlign: 'justify',
+                            lineHeight: 1.7,
+                        }}
+                    >
+                        This gallery features a collection of my digital artworks created using Adobe Photoshop and Illustrator. Each piece represents an opportunity to explore different styles, experiment with colors and compositions, and bring creative ideas to life.
+                        <br /><br />
+                        I enjoy the process of turning inspiration into visual concepts, whether through photo manipulation, digital illustrations, or graphic design. I'm particularly interested in how colors, typography, shapes, and visual elements work together to communicate ideas and create meaningful compositions.
+                        <br /><br />
+                        Beyond the finished artwork, each piece reflects my curiosity, creativity, and willingness to explore new techniques. This collection is a glimpse into my creative side and my continuous journey of learning, experimenting, and developing my skills as a digital artist.
                     </p>
                 </div>
             </div>

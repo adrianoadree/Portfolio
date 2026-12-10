@@ -1,6 +1,5 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
-import { motion } from "framer-motion";
 import SimoatLogo from '../Assets/Projects/Simoat/SIMOAT-logo-ver2.28f0f1202c52d57f2a61.png'
 import SimoatDisplay from '../Assets/SimOatDisplay.png'
 import WoopLogo from '../Assets/Projects/Woop/Woop_Logo_Outlined.png'
@@ -14,29 +13,99 @@ import BrickBreakerLogo from '../Assets/Projects/Brickbreaker/paddle.png'
 import Footer from '../Components/Footer';
 import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons';
 import ContactMe from '../Components/ContactMe';
+import bg from '../Assets/projectsbanner.jpg'
+import { motion, useScroll, useTransform } from "framer-motion";
 
 const Projects = () => {
 
+    const { scrollY } = useScroll();
 
+    const backgroundY = useTransform(
+        scrollY,
+        [0, 800],
+        ['0%', '35%']
+    );
 
     return (
         <>
             <title>Projects | Adrian Adriano</title>
             <meta name="description" content="Explore web development projects by Adrian Adriano, featuring responsive websites, React.js applications, WordPress, Bootstrap, and front-end development.Explore web development projects by Adrian Adriano, featuring responsive websites, React.js applications, WordPress, Bootstrap, and front-end development." />
-            <div className='row px-5' style={{ height: 'auto', minHeight: '100vh', backgroundColor: '#1d1d1dff' }}>
-                <div style={{ marginTop: '10em' }}>
-                    <h1 className='fade-text text-center fontTitle px-5 pt-5 m-auto' style={{ marginTop: '.2em', fontSize: "10em", color: "wheat" }}>
+            <div
+                className="row px-3 px-md-5 projects-hero"
+                style={{
+                    minHeight: '100vh',
+                    height: 'auto',
+                    position: 'relative',
+                    overflow: 'hidden',
+                    backgroundColor: '#0F0E0E',
+                }}
+            >
+                {/* PARALLAX BACKGROUND */}
+                <motion.div
+                    aria-hidden="true"
+                    style={{
+                        position: 'absolute',
+                        top: '-20%',
+                        left: 0,
+                        width: '100%',
+                        height: '140%',
+                        y: backgroundY,
+                        backgroundImage: `
+                        linear-gradient(
+                            to bottom,
+                            rgba(29, 29, 29, 0.69) 0%,
+                            rgba(15, 14, 14, 0.91) 70%,
+                            rgba(15, 14, 14, 0.98) 100%
+                        ),
+                        url(${bg})
+                    `,
+                        backgroundSize: 'cover',
+                        backgroundPosition: 'center',
+                        backgroundRepeat: 'no-repeat',
+                        zIndex: 0,
+                        pointerEvents: 'none',
+                    }}
+                />
+
+                {/* CONTENT */}
+                <div
+                    className="position-relative w-100"
+                    style={{
+                        marginTop: '10em',
+                        zIndex: 2,
+                    }}
+                >
+                    <h1
+                        className="fade-text text-center fontTitle px-2 px-md-5 pt-5 mx-auto"
+                        style={{
+                            marginTop: '.2em',
+                            fontSize: 'clamp(4rem, 10vw, 10em)',
+                            color: 'wheat',
+                        }}
+                    >
                         Projects
                     </h1>
-                    <p className="fontRaleway p-5 page-description" style={{ marginTop: '1em', fontSize: "2em", color: "#948979", textAlign: 'justify' }}>
-                        I’ve had the opportunity to work on a wide range of projects, from internship tasks and capstone work during my academic years to a recent personal project that I pursued out of pure interest. Each project has given me the chance to explore different areas of development, whether it’s building websites, creating mobile apps, or experimenting with game design.
-                        t
-                        Along the way, I’ve worked with different programming languages and frameworks, adapting to new tools and challenges with every project. What excites me most is seeing an idea turn into something functional and tangible, whether it’s a polished app or a simple prototype. This collection represents not just what I’ve built, but also how I continue to grow as a developer — curious, creative, and always ready to learn something new.
+
+                    <p
+                        className="fontRaleway p-3 p-md-5 page-description"
+                        style={{
+                            marginTop: '1em',
+                            fontSize: 'clamp(1.1rem, 2vw, 2em)',
+                            color: '#d0c5b0',
+                            textAlign: 'justify',
+                            lineHeight: 1.7,
+                        }}
+                    >
+                        This collection showcases my work across web development, academic projects, and personal explorations. From building responsive websites and developing applications to experimenting with different technologies, each project reflects my growth and creativity as a developer.
+
+                        <br /><br />Throughout my journey, I've worked with various programming languages, frameworks, content management systems, and design tools. These experiences have allowed me to explore front-end development, website functionality, user interface design, and responsive layouts.
+
+                        <br /><br />Each project has presented an opportunity to learn something new, solve challenges, and turn ideas into functional digital experiences. Whether developed for academic purposes or personal interest, these projects represent my continuous effort to strengthen my skills, explore new possibilities, and grow as a developer.
                     </p>
                 </div>
             </div>
             <div className='row px-5 fontRaleway py-5' style={{ backgroundColor: '#0F0E0E', color: "#948979", textAlign: 'justify' }}>
-                <div className='row mt-5'
+                <div className='row mt-5' ww
                 >
                     <motion.div className='col-lg-5 text-center m-auto'
                         initial={{ opacity: 0.6 }}

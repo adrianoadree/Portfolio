@@ -245,6 +245,14 @@
   margin-bottom: -150px !important;
 }
 
+/* Keep navigation elements above decorative content */
+.navstyle .nav-logo,
+.navstyle .text-link-container,
+.navstyle .hamburger {
+  position: relative;
+  z-index: 10000;
+}
+
 .nav-logo {
   font-size: 25px;
 }
@@ -642,9 +650,6 @@ body {
     font-size: .9em;
   }
 
-  .navstyle {
-    padding-left: 2em;
-  }
 
   .aboutme h1 {
     font-size: 1.55em !important;
@@ -734,4 +739,13 @@ body {
   filter: grayscale(0%) !important;
   -webkit-filter: grayscale(0%) !important;
   opacity: 1;
+}
+
+.aboutme-contact a {
+  transition: color 0.5s ease, transform 0.5s ease;
+}
+
+.aboutme-contact a:hover {
+  color: #CC5500 !important;
+  transform: translateY(-4px);
 }
