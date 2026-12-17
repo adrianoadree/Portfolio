@@ -1,5 +1,7 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
+import Alpine from '../Assets/Projects/Alpine-Rush/Alpine-Rush.png';
+import AlpineLogo from '../Assets/Projects/Alpine-Rush/Alpinefavicon.png';
 import SimoatLogo from '../Assets/Projects/Simoat/SIMOAT-logo-ver2.28f0f1202c52d57f2a61.png'
 import SimoatDisplay from '../Assets/SimOatDisplay.png'
 import WoopLogo from '../Assets/Projects/Woop/Woop_Logo_Outlined.png'
@@ -105,6 +107,75 @@ const Projects = () => {
                 </div>
             </div>
             <div className='row px-5 fontRaleway py-5' style={{ backgroundColor: '#0F0E0E', color: "#948979", textAlign: 'justify' }}>
+                <div className='row mt-5' ww
+                >
+                    <motion.div className='col-lg-5 text-center m-auto'
+                        initial={{ opacity: 0.6 }}
+                        whileHover={{
+                            scale: 1.1,
+                            transition: { duration: 0.2 },
+                        }}
+                        whileTap={{ scale: 0.9 }}
+                        whileInView={{ opacity: 1 }}
+                    >
+                        <motion.img className='screendisplay' src={Alpine} style={{ maxHeight: '60vh', opacity: '10%', maxWidth: '100%' }}
+                            initial={{ opacity: 0.6 }}
+                            whileHover={{
+                                scale: 1.1,
+                                transition: { duration: 0.5 },
+                            }}
+                            whileTap={{ scale: 0.9 }}
+                            whileInView={{ opacity: 1 }}
+                        />
+                    </motion.div>
+                    <motion.div className='col-lg-7 text-center'
+                        initial="hidden"
+                        whileInView="visible"
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.5 }}
+                        variants={{
+                            visible: { opacity: 1, scale: 1 },
+                            hidden: { opacity: 0, scale: 0 }
+                        }} >
+                        <img className='align-center project-logo' src={AlpineLogo} alt='IMS' style={{ maxHeight: '10em' }} />
+
+                        <div className='row'>
+                            <h1 className='pt-1 project-title' style={{ fontSize: '4em', color: 'wheat' }}>Alpine Rush</h1>
+                            <h2 className='' style={{}}>Personal Project 2026</h2>
+                            <p></p>
+                            <p className="fontRaleway p-1"
+                                style={{ marginTop: '1em', fontSize: "1.5em", color: "#948979", textAlign: 'justify' }}
+                            >
+                                Alpine Rush is a conceptual ski resort and equipment website showcasing winter sports gear, equipment features, and mountain experiences. Designed and developed as a personal web development practice project.                            </p>
+                        </div>
+                        <div className='project-container' style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                            <div>
+                                Built with HTML, CSS, and Bootstrap
+                            </div>
+                            <div className='projects-button-container' style={{ display: 'flex', alignItems: 'center', gap: '2em' }}>
+                                <a href='https://alpine-rush-ebon.vercel.app/' target='_blank' rel='noreferrer'>
+                                    <button className="projects-button dropshadow-hover fontRaleway px-4 py-3">
+                                        <FontAwesomeIcon
+                                            icon={faArrowUpRightFromSquare}
+                                            style={{ fontSize: '2em', marginRight: '8px' }}
+                                        />
+                                        <span>Visit Site</span>
+                                    </button>
+                                </a>
+                                <a href='https://github.com/adrianoadree/Alphine-Rush' target='_blank' rel='noreferrer'>
+                                    <button className="projects-button dropshadow-hover fontRaleway px-4 py-3">
+                                        <FontAwesomeIcon
+                                            icon={faGithub}
+                                            style={{ fontSize: '2em', marginRight: '8px' }}
+                                        />
+                                        <span>View Code</span>
+                                    </button>
+                                </a>
+                            </div>
+                        </div>
+
+                    </motion.div>
+                </div>
                 <div className='row mt-5' ww
                 >
                     <motion.div className='col-lg-5 text-center m-auto'
